@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessile Alegre — Moda Jeans com 53 Anos de História</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --indigo:#28406b; --indigo-d:#1c2e4f; --denim:#3a5f9e;
+    --cream:#f4efe7; --cream2:#fbf8f2; --copper:#b5734a; --ink:#23262c; --mut:#6b6258;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:"Mulish",system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+  h1,h2,h3,.dsp{font-family:"Playfair Display",Georgia,serif;line-height:1.12;font-weight:600}
+  a{color:inherit;text-decoration:none}
+  .stitch{border:2px dashed var(--copper);border-radius:4px}
+  nav{position:sticky;top:0;z-index:20;background:rgba(244,239,231,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e2d9c8}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+  .brand{font-family:"Playfair Display";font-weight:700;font-size:1.5rem;color:var(--indigo);letter-spacing:.02em}
+  .brand small{display:block;font-family:"Mulish";font-weight:600;font-size:.62rem;letter-spacing:.32em;color:var(--copper);text-transform:uppercase;margin-top:-3px}
+  .nav-links{display:flex;gap:32px;font-size:.86rem;font-weight:600;letter-spacing:.04em;color:var(--mut);text-transform:uppercase}
+  .nav-links a:hover{color:var(--indigo)}
+  @media(max-width:800px){.nav-links{display:none}}
+  header{padding:96px 0 96px;background:
+    linear-gradient(115deg,var(--indigo) 0 46%,var(--cream) 46% 100%)}
+  header .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+  @media(max-width:860px){header{background:var(--indigo);padding:74px 0}header .wrap{grid-template-columns:1fr;gap:32px}}
+  .hl{color:var(--cream)}
+  .tag{display:inline-block;color:var(--cream);border:1px solid rgba(244,239,231,.4);font-size:.74rem;
+    letter-spacing:.2em;text-transform:uppercase;font-weight:700;padding:8px 16px;border-radius:999px;margin-bottom:26px}
+  .hl h1{font-size:clamp(2.8rem,6vw,4.8rem);color:var(--cream)}
+  .hl h1 em{color:#e9c3a3;font-style:italic}
+  .hl p{color:#d4cfc4;font-size:1.08rem;margin:22px 0 36px;max-width:440px}
+  .cta{display:inline-flex;gap:10px;background:var(--copper);color:#fff;font-weight:700;font-size:.86rem;
+    letter-spacing:.05em;text-transform:uppercase;padding:15px 30px;border-radius:999px;transition:.2s}
+  .cta:hover{background:#9d6038;transform:translateY(-2px)}
+  .hcard{background:var(--cream2);border-radius:18px;padding:14px;box-shadow:0 30px 60px -36px rgba(28,46,79,.6)}
+  .hcard .in{padding:34px;border-radius:12px}
+  .hcard .in.stitch{border-color:#d8c4b0}
+  .hcard h3{font-size:1.6rem;color:var(--indigo);margin-bottom:6px}
+  .hcard p{color:var(--mut);font-size:.95rem}
+  .hcard .row{display:flex;justify-content:space-between;margin-top:22px;padding-top:18px;border-top:1px dashed #d8c4b0}
+  .hcard .row b{font-family:"Playfair Display";font-size:1.7rem;color:var(--copper);display:block}
+  .hcard .row small{color:var(--mut);font-size:.74rem;text-transform:uppercase;letter-spacing:.08em}
+  .reveal{opacity:0;transform:translateY(22px);animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards}
+  @keyframes rise{to{opacity:1;transform:none}}
+  section{padding:96px 0}
+  .eyebrow{color:var(--copper);font-size:.76rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:14px}
+  h2{font-size:clamp(2.1rem,4.4vw,3.2rem);color:var(--indigo);margin-bottom:16px}
+  .lead{color:var(--mut);max-width:620px;font-size:1.06rem}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+  @media(max-width:880px){.grid3{grid-template-columns:1fr}}
+  .card{background:var(--cream2);border-radius:16px;padding:36px;transition:.25s;border:1px solid #e6dccb}
+  .card:hover{transform:translateY(-5px);box-shadow:0 26px 54px -34px rgba(28,46,79,.45)}
+  .card .num{font-family:"Playfair Display";font-style:italic;color:var(--copper);font-size:1.3rem}
+  .card h3{font-size:1.32rem;color:var(--indigo);margin:8px 0}
+  .card p{color:var(--mut);font-size:.96rem}
+  .story{background:var(--indigo);color:var(--cream);border-radius:26px;padding:74px 60px;text-align:center;position:relative;overflow:hidden}
+  .story .wv{position:absolute;inset:0;opacity:.08;
+    background:repeating-linear-gradient(45deg,#fff 0 2px,transparent 2px 9px)}
+  .story h2{color:var(--cream)}
+  .story p{color:#d4cfc4;max-width:600px;margin:14px auto 0;font-size:1.08rem}
+  .story .big{font-family:"Playfair Display";font-size:clamp(3.4rem,9vw,6rem);color:#e9c3a3;line-height:1}
+  footer{background:var(--indigo-d);color:#c3cbdb;padding:64px 0 0}
+  .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:34px;padding-bottom:46px}
+  @media(max-width:760px){.fgrid{grid-template-columns:1fr}}
+  footer h4{font-family:"Playfair Display";color:#e9c3a3;font-size:1.1rem;margin-bottom:14px}
+  footer p,footer a{display:block;font-size:.92rem;margin-bottom:7px;color:#aab4cb}
+  .infra{border-top:1px solid #28406b;background:#15233f;font-family:"Mulish";font-size:.82rem}
+  .infra .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;padding:15px 32px;color:#8593b2}
+  .badge{background:var(--copper);color:#fff;padding:3px 11px;border-radius:6px;font-weight:700}
+  .dot{width:8px;height:8px;border-radius:50%;background:#e9c3a3;display:inline-block;margin-right:7px;box-shadow:0 0 8px #e9c3a3;animation:bl 1.6s infinite}
+  @keyframes bl{50%{opacity:.35}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <div class="brand">Tessile Alegre<small>Denim · desde 1972</small></div>
+  <div class="nav-links"><a href="#hist">História</a><a href="#colecao">Coleção</a><a href="#onde">Onde encontrar</a><a href="#contato">Contato</a></div>
+</div></nav>
+
+<header><div class="wrap reveal">
+  <div class="hl">
+    <span class="tag">Confecção familiar · 3 gerações</span>
+    <h1>O jeans que <em>atravessa</em> gerações.</h1>
+    <p>Da máquina de costura da família para o Brasil inteiro: 53 anos fazendo moda jeans com identidade, em Caxias do Sul.</p>
+    <a href="#colecao" class="cta">Ver a coleção →</a>
+  </div>
+  <div class="hcard">
+    <div class="in stitch">
+      <h3>Feito para durar</h3>
+      <p>Tradição artesanal encontrando tecnologia: ERP novo, e-commerce próprio e customização sob medida.</p>
+      <div class="row">
+        <div><b>1972</b><small>fundação</small></div>
+        <div><b>540</b><small>colaboradores</small></div>
+        <div><b>R$ 290mi</b><small>faturamento</small></div>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<section id="hist"><div class="wrap">
+  <div class="story">
+    <div class="wv"></div>
+    <div class="eyebrow" style="color:#e9c3a3">Nossa história</div>
+    <div class="big">53</div>
+    <h2>anos costurando histórias</h2>
+    <p>Fundada em 1972 em Caxias do Sul, a Tessile Alegre está na terceira geração da família. O fundador ainda passa pela fábrica todo dia — porque tradição também se transmite presença.</p>
+  </div>
+</div></section>
+
+<section id="colecao" style="background:var(--cream2)"><div class="wrap">
+  <div class="eyebrow">Coleção & customização</div>
+  <h2>Moda que veste do seu jeito</h2>
+  <p class="lead">Do clássico ao sob medida: nosso jeans agora pode ser personalizado em bordado e medidas, conectando lojas físicas, e-commerce e cliente final.</p>
+  <div class="grid3">
+    <div class="card"><div class="num">01</div><h3>Linha jeans</h3><p>Coleções autorais com o caimento e a durabilidade que construíram a marca.</p></div>
+    <div class="card"><div class="num">02</div><h3>Customização em massa</h3><p>Bordado e medidas sob demanda via app — moda pessoal em escala.</p></div>
+    <div class="card"><div class="num">03</div><h3>E-commerce próprio</h3><p>Loja online integrada ao estoque das lojas físicas, em todo o Brasil.</p></div>
+  </div>
+</div></section>
+
+<section id="onde"><div class="wrap">
+  <div class="eyebrow">Onde encontrar</div>
+  <h2>Perto de você</h2>
+  <div class="grid3">
+    <div class="card"><h3 style="color:var(--copper)">4 lojas</h3><p>Lojas próprias com a coleção completa e atendimento da marca.</p></div>
+    <div class="card"><h3 style="color:var(--copper)">380 lojistas</h3><p>Parceiros multimarca levando a Tessile a todo o país.</p></div>
+    <div class="card"><h3 style="color:var(--copper)">Online</h3><p>E-commerce próprio com entrega nacional e troca facilitada.</p></div>
+  </div>
+</div></section>
+
+<footer id="contato">
+  <div class="wrap fgrid">
+    <div><h4>Tessile Alegre</h4><p>Confecção têxtil familiar especializada em moda jeans, unindo 53 anos de tradição à transformação digital.</p><p>Caxias do Sul · Rio Grande do Sul · Brasil</p></div>
+    <div><h4>Marca</h4><a>Lojas próprias</a><a>Lojistas multimarca</a><a>Customização</a></div>
+    <div><h4>Contato</h4><a>contato@tessilealegre.exemplo</a><a>+55 54 0000-0000</a></div>
+  </div>
+  <div class="infra"><div class="wrap">
+    <span><span class="dot"></span>Servido por <span class="badge" id="host">web-srv-01</span></span>
+    <span>Uptime: <span id="up">00:00:00</span></span>
+    <span>Tessile Alegre · ambiente de demonstração</span>
+  </div></div>
+</footer>
+
+<script>
+  /* >>> ALUNO: altere INSTANCE_LABEL em CADA instância EC2 para visualizar o Auto Scaling pelo balanceador <<< */
+  const INSTANCE_LABEL = "web-srv-01";
+  document.getElementById("host").textContent = INSTANCE_LABEL;
+  document.title = "Tessile Alegre · " + INSTANCE_LABEL;
+  const t0=Date.now();
+  setInterval(()=>{const s=(Date.now()-t0)/1000|0;
+    document.getElementById("up").textContent=
+    [s/3600|0,s/60%60|0,s%60].map(n=>String(n).padStart(2,'0')).join(':');},1000);
+</script>
+</body>
+</html>
